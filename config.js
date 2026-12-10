@@ -1,0 +1,1 @@
+window.SPIDER_API=''

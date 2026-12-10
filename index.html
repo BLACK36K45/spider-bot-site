@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050403" />
+  <meta name="description" content="SPIDER — لوحة ربط وإدارة بوت واتساب" />
+  <title>SPIDER — سبايدر بوت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas><div class="scanlines" aria-hidden="true"></div><div class="web-corner" aria-hidden="true"></div>
+  <div id="welcome" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+    <div class="modal hud-box"><span class="modal-kicker">SYSTEM MESSAGE // 001</span><h2 id="welcome-title">إشعار من النظام</h2><p id="welcome-text"></p><div class="modal-actions"><button id="accept-entry" class="gold-button">نعم، أدخل</button><button id="decline-entry" class="ghost-button">لا</button></div></div>
+  </div>
+  <main id="app" class="site-shell">
+    <header class="topbar"><a class="brand" href="#home" aria-label="SPIDER"><span class="brand-mark">✦</span><span><b>SPIDER</b><small>WHATSAPP BOT // CONSOLE</small></span></a><div class="system-state"><i></i><span id="system-label">SYSTEM ONLINE</span></div></header>
+    <section id="home" class="hero section"><div class="hero-copy"><div class="eyebrow"><span></span> لوحة تحكم عالم SPIDER</div><h1 data-text="SPIDER">SPIDER</h1><p>فعّل بوتك، راقب اتصاله، واستكشف أوامره من واجهة سبايدر بوت.</p><div class="hero-actions"><a class="gold-button" href="#install">تفعيل البوت <b>←</b></a><a class="ghost-button" href="#skills">الأقسام</a></div></div><div class="spider-figure" aria-hidden="true"><span class="thread"></span><span class="spider">✦</span></div></section>
+    <section class="status-panel hud-box"><div class="section-heading"><span class="eyebrow">PLAYER STATUS</span><span class="corner-label">RANK // S</span></div><div class="profile"><div class="rank">S</div><div><h2>سبايدر بوت</h2><p>الاسم: <b>SPIDER</b></p></div><div class="active-card"><small>البوتات المتصلة الآن</small><strong id="active-bots">—</strong><span id="count-label">جارٍ التحديث</span></div></div><div class="bars"><div><span>HP</span><div class="bar"><i style="width:92%"></i></div><b>92%</b></div><div><span>MP</span><div class="bar"><i style="width:76%"></i></div><b>76%</b></div><div><span>XP</span><div class="bar"><i style="width:64%"></i></div><b>64%</b></div></div></section>
+    <section id="install" class="section install-grid"><div><a class="ghost-button channel-button" href="https://whatsapp.com/channel/0029Vb8ozuL5Ui2cszzRAV47" target="_blank" rel="noopener">قناة البوت <b>↗</b></a><span class="eyebrow">QUEST // 001</span><h2>استيقاظ البوت</h2><p class="muted">أدخل الرقم، اطلب كود الربط الحقيقي، ثم أكمل الخطوات من واتساب.</p><ol class="steps"><li>اضغط الزر ← <b>واتساب</b> &gt; الإعدادات &gt; الأجهزة المرتبطة</li><li>اختر ← <b>ربط جهاز</b> ثم «الربط برقم الهاتف»</li><li>أدخل الكود الظاهر هنا</li><li>أرسل <b>.اوامر</b> داخل واتساب</li><li>استمتع بعالم SPIDER</li></ol></div><div class="pair-card hud-box"><div class="card-title"><span class="eyebrow">NEW SESSION</span><span>◎</span></div><h3>ربط رقم واتساب</h3><form id="pair-form" novalidate><label for="phone">رقم الواتساب كاملًا <small>برمز الدولة وبدون +</small></label><input id="phone" inputmode="numeric" autocomplete="tel" maxlength="15" placeholder="201012345678" required /><button id="pair-button" class="gold-button full" type="submit"><span>تفعيل البوت</span><b>←</b></button></form><div id="pair-result" class="pair-result" hidden><div class="code-label">PAIRING CODE <span id="countdown">02:00</span></div><strong id="pair-code">----</strong><div class="result-actions"><button id="copy-button" class="ghost-button">نسخ الكود</button><a id="whatsapp-link" class="gold-button" href="https://wa.me" target="_blank" rel="noopener">افتح واتساب</a></div><p id="pair-status"></p></div><p id="form-message" class="form-message" role="status" aria-live="polite"></p></div></section>
+    <section id="skills" class="section"><div class="section-heading"><div><span class="eyebrow">SECTIONS</span><h2>الأقسام</h2></div><span class="corner-label">08 SECTIONS</span></div><div class="accordion" id="skills-list"></div></section>
+    <section id="commands" class="section"><div class="section-heading"><div><span class="eyebrow">COMMAND DATABASE</span><h2>قائمة الأوامر</h2></div></div><input id="command-search" class="search" placeholder="ابحث عن أمر أو قسم..." aria-label="بحث في الأوامر" /><div id="command-filters" class="command-filters" aria-label="أقسام الأوامر"></div><div id="commands-list" class="commands-grid"></div></section>
+    <footer><b>SPIDER BOT²</b><span>© سبايدر بوت — كل الأنظمة تعمل</span></footer>
+  </main>
+  <nav class="bottom-nav"><a href="#home">⌂<span>الرئيسية</span></a><a href="#install">⌁<span>تنصيب</span></a><a href="#skills">✦<span>أقسام</span></a><a href="#commands">⌘<span>أوامر</span></a></nav>
+  <script src="./config.js"></script><script src="./app.js"></script>
+</body>
+</html>
